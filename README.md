@@ -110,11 +110,11 @@ Contributions are welcome! If you'd like to improve NOTESY, please fork the repo
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the MIT License.
 
 ## Acknowledgements
 
-- [Gemini 2.0 Flash API](https://developers.google.com/genai)
+- [Gemini 2.0 Flash API](https://ai.google.dev/gemini-api/docs)
 - [Flask](https://flask.palletsprojects.com/)
 - [PyPDF2](https://pypi.org/project/PyPDF2/)
 - [Pillow](https://pillow.readthedocs.io/)
